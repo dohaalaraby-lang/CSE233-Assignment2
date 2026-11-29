@@ -113,11 +113,11 @@ filenames before submitting the project.
 
 ### Linker
 
-![Linker](linker.png)
+![Linker](SCREEN%20SHOTS/linker/linker.jpeg)
 
 ### Loader
 
-![Loader](loader.png)
+![Loader](SCREEN%20SHOTS/loader/loader.jpeg)
 
 ## Support
 
