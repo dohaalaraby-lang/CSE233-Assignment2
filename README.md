@@ -109,15 +109,15 @@ filenames before submitting the project.
 
 ### Process creation and compilation
 
-![Process creation](SCREEN%20SHOTS/process_creation/process_creation.jpeg)
+![Process creation](process_creation.png)
 
 ### Linker
 
-![Linker](SCREEN%20SHOTS/linker/linker.jpeg)
+![Linker](linker.png)
 
 ### Loader
 
-![Loader](SCREEN%20SHOTS/loader/loader.jpeg)
+![Loader](loader.png)
 
 ## Support
 
