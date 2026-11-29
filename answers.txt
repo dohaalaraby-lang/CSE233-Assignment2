@@ -1,0 +1,52 @@
+Operating Systems - Assignment 2
+Name: Doha Mahmoud Alaraby
+ID: 24100571
+Course: CSE233
+
+1. GCC
+GCC is a compiler used to compile C programs. It can also call
+the linker to produce an executable file.
+
+2. Linker
+The linker combines object files and the required libraries to
+create an executable file. It connects function calls to their
+definitions, such as the call to hello() in file2.c.
+
+3. Loader
+The loader loads an executable into memory and prepares it to run.
+For a dynamically linked program, the dynamic loader also loads
+required shared libraries.
+
+4. ldd
+The ldd command displays the shared libraries required by a program.
+
+5. Code explanation
+
+process_creation.c:
+This program uses fork() to create a child process. When fork()
+returns 0, the child process runs. A positive return value means
+that the parent process is running. A negative value means the
+creation failed. getpid() returns the ID of the current process,
+and printf() displays it. The order of the two messages can change.
+
+file1.c:
+This file defines a function called hello(). The function prints
+"hello from updated file1!" when called.
+
+file2.c:
+This file declares hello() and calls it inside main(). GCC compiles
+and links file1.c and file2.c to produce output_program. Changing
+the message in file1.c and rebuilding changes the program output.
+
+program.c:
+This program prints "this is a simple program." using printf().
+It returns 0 when it finishes. The ldd command can be used on the
+executable to inspect its shared libraries, such as libc on Ubuntu.
+
+6. Makefile
+The Makefile contains rules for compiling the three programs.
+The all target builds program, process_creation and
+output_program. Each rule lists the source files needed for its
+target and the gcc command used to build it. The output_program
+rule uses both file1.c and file2.c. The clean target removes the
+compiled executables. Running make again can rebuild changed files.
