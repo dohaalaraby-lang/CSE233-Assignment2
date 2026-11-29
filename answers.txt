@@ -31,7 +31,7 @@ and printf() displays it. The order of the two messages can change.
 
 file1.c:
 This file defines a function called hello(). The function prints
-"hello from updated file1!" when called.
+"hello from file!" when called.
 
 file2.c:
 This file declares hello() and calls it inside main(). GCC compiles
