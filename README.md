@@ -74,7 +74,7 @@ PID values may differ between runs.
 Expected output:
 
 ```text
-hello from updated file1!
+hello from file!
 ```
 
 The two source files are compiled and linked into one executable.
