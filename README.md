@@ -109,8 +109,7 @@ filenames before submitting the project.
 
 ### Process creation and compilation
 
-![Process creation]
-(SCREEN%20SHOTS/process_creation/process_creation.jpeg)
+![Process creation](SCREEN%20SHOTS/process_creation/process_creation.jpeg)
 
 ### Linker
 
